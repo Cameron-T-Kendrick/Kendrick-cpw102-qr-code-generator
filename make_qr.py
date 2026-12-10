@@ -24,7 +24,7 @@ def png_filename(filename):
     if filename.lower().endswith(".png"):
         return filename
     return filename.append(".png")
-
+ 
 
 def save_qr(content, filename):
     """Use qrcode to encode the exact content and save a PNG in output/.
