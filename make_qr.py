@@ -1,4 +1,5 @@
 from pathlib import Path
+import qrcode
 
 
 def get_input(prompt):
@@ -7,7 +8,11 @@ def get_input(prompt):
     Return a string with surrounding whitespace removed, preserving spaces
     and punctuation within the response.
     """
-    pass
+    while True:
+        user_input = input(prompt).strip()
+
+        if user_input:
+            return user_input
 
 
 def png_filename(filename):
